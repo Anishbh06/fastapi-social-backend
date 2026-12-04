@@ -6,7 +6,7 @@ from pydantic import ConfigDict
 
 class UserCreate(BaseModel):
     email: EmailStr
-    password: constr(min_length=0, max_length=72)
+    password: constr(min_length=8, max_length=72)
 
 class UserResponse(BaseModel):
     id: int
