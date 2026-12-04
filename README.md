@@ -2,9 +2,8 @@
 
 [![tests](https://github.com/Anishbh06/fastapi-social-backend/actions/workflows/ci.yml/badge.svg)](https://github.com/Anishbh06/fastapi-social-backend/actions/workflows/ci.yml)
 
-A small social-media style REST API: users register, log in with JWT, and write posts. Users can only edit or delete their own posts. It is deployed on Render with PostgreSQL.
+A small social-media style REST API: users register, log in with JWT, and write posts. Users can only edit or delete their own posts. It is live, so you can try it without installing anything: [Swagger UI](https://live-demos-1usa.onrender.com/social/docs). The free host sleeps when idle, so the first request can take up to a minute. To run it yourself, see below.
 
-- Live docs: https://fastapi-social-backend-ivjy.onrender.com/docs (free tier, the first request can take ~30s to wake up)
 - Short demo video: https://www.loom.com/share/88107d4d032047a78b65e2ef4b7ddc4a
 - Postman collection: https://www.postman.com/technical-participant-84645882/social-media-backend-fastapi/collection/40622863-8a748c04-e1bf-4410-a82e-10ad5700c67d/
 
